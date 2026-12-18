@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Public economic numbers for eKnomics modules. Numbers only; no student data.",
- "checkedAt": "2026-12-12T07:07:24Z",
+ "checkedAt": "2026-12-18T19:00:29Z",
  "series": {
   "mortgage30": {
    "label": "30-year fixed mortgage rate",
@@ -10,14 +10,10 @@
    "fred": "MORTGAGE30US",
    "frequency": "weekly",
    "latest": {
-    "date": "2026-12-10",
-    "value": 7.23
+    "date": "2026-12-17",
+    "value": 7.15
    },
    "recent": [
-    [
-     "2026-09-17",
-     6.95
-    ],
     [
      "2026-09-24",
      7.03
@@ -65,6 +61,10 @@
     [
      "2026-12-10",
      7.23
+    ],
+    [
+     "2026-12-17",
+     7.15
     ]
    ],
    "annual": {
@@ -78,9 +78,9 @@
     "2023": 6.81,
     "2024": 6.72,
     "2025": 6.6,
-    "2026": 6.6
+    "2026": 6.61
    },
-   "annualThrough": "2026-12-10"
+   "annualThrough": "2026-12-17"
   },
   "mortgage15": {
    "label": "15-year fixed mortgage rate",
@@ -89,14 +89,10 @@
    "fred": "MORTGAGE15US",
    "frequency": "weekly",
    "latest": {
-    "date": "2026-12-10",
-    "value": 6.51
+    "date": "2026-12-17",
+    "value": 6.55
    },
    "recent": [
-    [
-     "2026-09-17",
-     6.26
-    ],
     [
      "2026-09-24",
      6.42
@@ -144,6 +140,10 @@
     [
      "2026-12-10",
      6.51
+    ],
+    [
+     "2026-12-17",
+     6.55
     ]
    ]
   },
@@ -509,7 +509,7 @@
   }
  },
  "priceMachine": {
-  "checkedAt": "2026-12-12",
+  "checkedAt": "2026-12-18",
   "label": "Ch 24 Price Time Machine: today's prices and the GDP deflator",
   "source": "BLS, BEA and Census (via FRED); hand-checked items carry their own source",
   "items": {
