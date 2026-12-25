@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "about": "Public economic numbers for eKnomics modules. Numbers only; no student data.",
- "checkedAt": "2026-12-18T19:00:29Z",
+ "checkedAt": "2026-12-25T19:56:07Z",
  "series": {
   "mortgage30": {
    "label": "30-year fixed mortgage rate",
@@ -10,14 +10,10 @@
    "fred": "MORTGAGE30US",
    "frequency": "weekly",
    "latest": {
-    "date": "2026-12-17",
-    "value": 7.15
+    "date": "2026-12-24",
+    "value": 7.21
    },
    "recent": [
-    [
-     "2026-09-24",
-     7.03
-    ],
     [
      "2026-10-01",
      7.28
@@ -65,6 +61,10 @@
     [
      "2026-12-17",
      7.15
+    ],
+    [
+     "2026-12-24",
+     7.21
     ]
    ],
    "annual": {
@@ -78,9 +78,9 @@
     "2023": 6.81,
     "2024": 6.72,
     "2025": 6.6,
-    "2026": 6.61
+    "2026": 6.62
    },
-   "annualThrough": "2026-12-17"
+   "annualThrough": "2026-12-24"
   },
   "mortgage15": {
    "label": "15-year fixed mortgage rate",
@@ -89,14 +89,10 @@
    "fred": "MORTGAGE15US",
    "frequency": "weekly",
    "latest": {
-    "date": "2026-12-17",
-    "value": 6.55
+    "date": "2026-12-24",
+    "value": 6.59
    },
    "recent": [
-    [
-     "2026-09-24",
-     6.42
-    ],
     [
      "2026-10-01",
      6.6
@@ -144,6 +140,10 @@
     [
      "2026-12-17",
      6.55
+    ],
+    [
+     "2026-12-24",
+     6.59
     ]
    ]
   },
@@ -436,59 +436,59 @@
    "pop": "B230RC0Q173SBEA"
   },
   "values": {
-   "gdp": 33056.203,
-   "incomeFromROW": 1749.534,
-   "incomeToROW": 1779.229,
-   "gnp": 33026.509,
-   "cfc": 5469.006,
-   "nnp": 27557.503,
-   "statDisc": -172.248,
-   "ni": 27729.751,
-   "gdi": 33228.451,
-   "comp": 16474.383,
-   "prodTaxes": 2326.353,
-   "subsidies": 123.626,
-   "nos": 9082.335,
-   "netInterestDom": 1153.209,
-   "busTransfers": 260.76,
-   "proprietors": 2149.006,
-   "rental": 1202.991,
-   "corpProfitsDom": 4377.842,
-   "govEntSurplus": -61.472,
-   "corpProfits": 4915.491,
-   "prodTaxesLessSubs": 2202.727,
-   "socialInsurance": 2098.492,
-   "netInterestMisc": 608.346,
-   "assetIncome": 4719.495,
-   "transfers": 5199.84,
-   "pi": 27624.742,
-   "personalTaxes": 3410.082,
-   "outlays": 23261.456,
-   "corpTaxes": 889.335,
-   "retained": 1629.077,
+   "gdp": 33067.806,
+   "incomeFromROW": 1751.219,
+   "incomeToROW": 1787.588,
+   "gnp": 33031.437,
+   "cfc": 5474.113,
+   "nnp": 27557.324,
+   "statDisc": -185.825,
+   "ni": 27743.149,
+   "gdi": 33253.631,
+   "comp": 16475.004,
+   "prodTaxes": 2338.214,
+   "subsidies": 124.734,
+   "nos": 9091.034,
+   "netInterestDom": 1169.312,
+   "busTransfers": 259.956,
+   "proprietors": 2139.908,
+   "rental": 1202.797,
+   "corpProfitsDom": 4380.573,
+   "govEntSurplus": -61.513,
+   "corpProfits": 4910.336,
+   "prodTaxesLessSubs": 2213.48,
+   "socialInsurance": 2098.528,
+   "netInterestMisc": 625.695,
+   "assetIncome": 4721.625,
+   "transfers": 5213.183,
+   "pi": 27631.475,
+   "personalTaxes": 3404.896,
+   "outlays": 23237.676,
+   "corpTaxes": 890.548,
+   "retained": 1581.892,
    "pop": 343007.0
   },
   "chain": {
-   "gdp": 33056.203,
-   "netForeignIncome": -29.695,
-   "gnp": 33026.509,
-   "depreciation": 5469.006,
-   "nnp": 27557.503,
-   "statDisc": -172.248,
-   "ni": 27729.751,
-   "indirectTaxes": 2202.727,
-   "corpTaxes": 889.335,
-   "retained": 1629.077,
-   "socialSecurityTaxes": 2098.492,
-   "transfers": 5199.84,
-   "pi": 27624.742,
-   "netInterest": 1514.782,
-   "personalTaxes": 3410.082,
-   "di": 24214.66,
-   "spending": 23261.456,
-   "saving": 953.204,
-   "savingRate": 3.936,
-   "ndp": 27587.197
+   "gdp": 33067.806,
+   "netForeignIncome": -36.369,
+   "gnp": 33031.437,
+   "depreciation": 5474.113,
+   "nnp": 27557.324,
+   "statDisc": -185.825,
+   "ni": 27743.149,
+   "indirectTaxes": 2213.48,
+   "corpTaxes": 890.548,
+   "retained": 1581.892,
+   "socialSecurityTaxes": 2098.528,
+   "transfers": 5213.183,
+   "pi": 27631.475,
+   "netInterest": 1459.591,
+   "personalTaxes": 3404.896,
+   "di": 24226.579,
+   "spending": 23237.676,
+   "saving": 988.903,
+   "savingRate": 4.082,
+   "ndp": 27593.693
   }
  },
  "madisonIncome": {
@@ -509,7 +509,7 @@
   }
  },
  "priceMachine": {
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-25",
   "label": "Ch 24 Price Time Machine: today's prices and the GDP deflator",
   "source": "BLS, BEA and Census (via FRED); hand-checked items carry their own source",
   "items": {
@@ -590,7 +590,7 @@
    "unit": "index, same base year for every value",
    "latest": {
     "date": "2026-07-01",
-    "value": 134.02
+    "value": 134.077
    },
    "years": {
     "1971": 21.21,
